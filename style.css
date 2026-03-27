@@ -1,0 +1,64 @@
+
+
+    .first {
+        display: flex;
+        flex-direction: row;
+        gap: 72px;
+        padding: 30px;
+        align-items: center;
+        
+        width: 500px;
+        justify-content: center;
+       text-align: center; 
+    
+}
+
+.image {
+    width: 150px;
+    padding: 10px;
+}
+
+.flexdirection {
+   color: blue;
+   
+
+}
+
+.mainprofiles {
+  display: flex;
+        flex-direction: row;
+    gap: 72px;
+    justify-content: space-around;
+    width: 150px;
+    
+    
+}
+
+.Aboutme {
+    display: flex;
+        flex-direction: row;
+    
+    width: 400px;
+    justify-content: space-around;
+    
+}
+h1{
+    color: blue;
+}
+.contact{
+    display: flex;
+    flex-direction: row;
+    width: 500px;
+    
+
+}
+.nav{
+    display: flex;
+    flex-direction: row;
+}
+.row{
+    display: flex;
+    list-style-type: none;
+    padding: 0px;
+    margin: 0px;
+}
