@@ -1,64 +1,121 @@
-
-
-    .first {
-        display: flex;
-        flex-direction: row;
-        gap: 72px;
-        padding: 30px;
-        align-items: center;
-        
-        width: 500px;
-        justify-content: center;
-       text-align: center; 
+body{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    background: var(--clr-gray200);
+}
+.nav-list{
+    background: white;
+    box-shadow: 0px 0px 10px var(--clr-gray200);
+    margin: 0;
+    padding: 1rem 0;
+    border-radius: var(--radius);
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    color: #ffb703;
+}
+.nav-item{
+    list-style: none;
+    margin-right: 2rem;
     
 }
-
-.image {
+.nav-itemb{
+    text-decoration: none;
+    color: black;
+}
+.btn{
+font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+font-size: 1rem;
+background: var(--clr-primary);
+border:none;
+outline: none;
+border-radius: var(--radius);
+padding: 0.5rem 1rem;
+cursor: pointer;
+transition: all 200ms ease-in;
+}
+.home{
     width: 150px;
-    padding: 10px;
-}
-
-.flexdirection {
-   color: blue;
-   
-
-}
-
-.mainprofiles {
-  display: flex;
-        flex-direction: row;
+    min-height: 100vh;
+    background: white;
+    display: flex;
+    align-items: center;
     gap: 72px;
-    justify-content: space-around;
+    padding: 30px 12% 0;
+}
+.first{
+    display: flex;
+    box-sizing: content-box;
+    box-shadow: 0 4px 8px 0 goldenrod;
+
+}
+.first h1{
+    font-size: 42px;
+    line-height: 1.2;
+    color: #ffb703;
+}
+.first p{
+    font-size: 18px;
+    margin: 25px 0 30px;
+}
+.image{
+    border-radius: 50%;
     width: 150px;
-    
-    
 }
+.abt{
+    background-color:#ffb703 ;
+}
+.aboutme{
+    display: flex;
+}
+.imagea{
+    position: relative;
+    width: 120px;
+    box-shadow: 0 2px 4px 0 gold;
+    border-radius: 50%;
+    text-align: right;
+}
+.mainprofiles{
+    display: flex;
+    justify-content: space-between;
+}
+.flexdirection{
+    box-sizing: content-box;
+    box-shadow: 0 2px 4px 0 gold;
 
-.Aboutme {
+}
+.contact h2{
+    text-align: center;
+    margin-top: 3rem;
+    margin-bottom: 1rem;
+    font-size: 36px;
+}
+.contact form{
+    max-width: 50rem;
+    margin: 1rem auto;
+    text-align: center;
+    margin-bottom: 3rem;
+}
+.contact form .input-box{
     display: flex;
-        flex-direction: row;
+    justify-content: center;
     
-    width: 400px;
-    justify-content: space-around;
+}
+.contact form textarea{
+    max-width: 75rem;
+    padding: 1.5rem;
+    font-size: 18px;
+    color: black;
+    background: white;
+    border-radius: 8rem;
+    margin: 1rem 0;
+    resize: none;
+}
+ .contact{
+    text-align: center;
+ }  
+ .skills{
+    box-sizing: content-box;
+    box-shadow:0 2px 4px 0 gold ;
     
-}
-h1{
-    color: blue;
-}
-.contact{
-    display: flex;
-    flex-direction: row;
-    width: 500px;
-    
-
-}
-.nav{
-    display: flex;
-    flex-direction: row;
-}
-.row{
-    display: flex;
-    list-style-type: none;
-    padding: 0px;
-    margin: 0px;
-}
+ }
+ 

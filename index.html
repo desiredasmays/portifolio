@@ -8,68 +8,59 @@
     <link rel="stylesheet" href="style.css">
 </head>
 
-<body style="background-color: black;">
-    <div id="main">
-        <header>
-            <nav class="navbar navbar expand-ig navbar-light">
-
-
-
-                <div class="nav">
-                    <ul class="row">
-                        <li>
-                            <a href="#" class="nav-link">Home</a>
-                        </li>
-
-
-                        <li class="nav-item active">
-                            <a href="#About" class="nav-link">About</a>
-                        </li>
-
-                        <li class="nav-item active">
-                            <a href="#Projects" class="nav-link">Projects</a>
-                        </li>
-
-
-                        <li class="nav-item active">
-                            <a href="#Skills" class="nav-link">Skills</a>
-                        </li>
-
-                        <li class="nav-item active">
-                            <a href="#Contact me" class="nav-link">Contact me</a>
-                        </li>
-                    </ul>
-                </div>
-
-
-            </nav>
-
-
-
-        </header>
+<body>
+    <header>
+   <navbar>
+    <ul class="nav-list">
+        <li class="nav-item">
+            <a href="#">Home</a>
+        </li>
+         <li class="nav-item">
+            <a href="#">About</a>
+        </li>
+         <li class="nav-item">
+            <a href="#">Projects</a>
+        </li>
+         <li class="nav-item">
+            <a href="#">Skills</a>
+        </li>
+         <li class="nav-item">
+            <a href="#">Contact me</a>
+        </li>
+        <li class="nav-item">
+        <button class="btn">Portifolio</button>
+        </li>
+    </ul>
+   </navbar>
+   </header>
         <!-- Home page -->
-    </div>
+    <section class="home>">
     <div class="first">
         <div>
             <h1 class="name">Hi, i'm Ayebare Desire</h1>
-            <p class="myself" style="color: white;text-align: center;">I am a junior frontend web developer.I have great interest in
+            <p class="myself" style="color: goldenrod;text-align: center;">I am a junior frontend web developer.I have great interest in
                 technology.</p>
         </div>
         <div>
             <img src="IMG_20260222_094148.jpg" class="image">
         </div>
     </div>
+    </section>
     <!-- About me -->
+     <section class="abt">
     <div class="Aboutme" style="text-align: center;">
         <div class="mini">
-            <h1>About me</h1>
-            <p style="color: white;">I am a girl aged 20 years. I have currently completed my HSC from Bweranyangi Girls
+            <h1 style="color: aliceblue; text-align: left;">About me</h1>
+            <p style="color: white; text-align: left;">I am a girl aged 20 years. I have currently completed my HSC from Bweranyangi Girls
                 SSS.
                 <br>Am a junior web developer.I am currently in position to code using html and css.
             </p>
+            <img src="IMG_20260222_094148.jpg" class="imagea">
         </div>
     </div>
+    </section>
     <!-- Profiles -->
+     <section>
     <div class="mainprofiles">
         <div class="flexdirection">
             <div>
@@ -78,6 +69,7 @@
             <div>
                 <p>This is a restaurant project of delicious bites restaurant.</p>
                 <img src="alex-faulkner-hubWG22IEq8-unsplash.jpg" width="75px">
+                <a href="">View page</a>
             </div>
         </div>
         <div class="flexdirection">
@@ -98,6 +90,8 @@
         </div>
     </div>
     <div>
+        </section>
+        <section class="skills">
         <!-- skills -->
         <ul>
             <li>Coding with html and css</li>
@@ -105,11 +99,13 @@
             <li>Microsoft office</li>
             <li>building simple websites</li>
         </ul>
+        </section>
     </div>
+    <section class="contactme">
     <!-- contact me -->
     <div class="contact">
-        <h1>Contact me</h1>
-        <form style="color: white;">
+        <h2>Contact me</h2>
+        <form style="color: goldenrod;">
             <label for="Name">Name:</label><br>
             <input type="text" id="Name"><br>
 
@@ -118,8 +114,25 @@
 
             <label for="Phone number">phone number:</label><br>
             <input type="text" id="Phone number"><br>
+            <textarea name="" id="" cols="30" rows="10" placeholder="Your Message"></textarea>
+            <input type="submit" value="Send message" class="end">
         </form>
+        
     </div>
+    <!-- Social media links -->
+    </section>
+    <footer class="footer">
+        <div class="social">
+            <a href="#"></a>
+            <a href="#"></a>
+            <a href="#"></a>
+        </div>
+        <ul class="list">
+            <li>
+                <a href="#"></a>
+            </li>
+        </ul>
+    </footer>
 </body>
 
 </html>
